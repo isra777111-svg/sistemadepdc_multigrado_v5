@@ -1,0 +1,9 @@
+[build]
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[dev]
+  port = 8899
+  staticServerPort = 9099
